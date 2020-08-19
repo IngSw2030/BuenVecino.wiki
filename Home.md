@@ -1,1 +1,1 @@
-# Bienvenido a BuenVecino wiki!
+# ¡Bienvenido a BuenVecino!
