@@ -20,7 +20,14 @@ Tengo 21 años, nací en la ciudad de Bucaramanga y soy estudiante de la carrera
 ## John Jairo Martínez - Líder de Desarrollo
 ![John - Wiki](https://user-images.githubusercontent.com/60205335/90598026-e2e2ca80-e1b7-11ea-831c-cadc1c64755c.JPG)
 
-Soy estudiante de octavo semestre de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Nací el 10 de enero del año 2000. Me interesan los temas relacionados al desarrollo de software, así como la programación en diferentes lenguajes. Actualmente sé programar en Java, C++ y Python, y estoy aprendiendo lenguajes de programación web.
+Soy estudiante de octavo semestre de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Nací el 10 de enero del año 2000. Me interesan los temas relacionados al desarrollo de software, así como la programación en diferentes lenguajes. Actualmente sé programar en Java, C++ y Python, y estoy aprendiendo lenguajes de programación web. 
+Entre mis responsabilidades como líder de desarrollo del proyecto se encuentran:
+ - diseñar los planes necesarios para llevar a cabo el desarrollo del software
+ - proponer y guiar las actividades necesarias para el correcto desarrollo del software y velar por su cumplimiento
+ - promover buenas prácticas de desarrollo dentro del grupo de trabajo
+ - promover el buen uso de los recursos destinados al desarrollo
+ - garantizar la fiabilidad del software
+
 
 ## Stiven González - Líder de Configuración
 ![Stiven - Wiki](https://user-images.githubusercontent.com/60205335/90598021-e0807080-e1b7-11ea-9e9e-2806e1b15d07.JPG)
