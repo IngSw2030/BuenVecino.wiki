@@ -1,8 +1,9 @@
 # Nuestro Equipo
 ## Juan José Afanador - Líder de Proyecto
 ![Afa - Wiki](https://user-images.githubusercontent.com/60205335/90597945-b3cc5900-e1b7-11ea-8b4e-3f84086ebda8.jpg)
-
-
+Tengo 21 años, estudie en el Instituto técnico central, voy en octavo semestre de ingeniería de sistemas, Me gusta bastante indagar sobre metodologías agiles y Lean.
+Como líder de proyecto mi propósito es que todo se realice en armonía, siguiendo parámetros prestablecidos y dando a conocer las normas desde el principio.
+Mi objetivo es entregar un buen producto, a medida y escalable.
 ## Santiago Roa Dueñas - Líder de Calidad
 ![Roa - Wiki](https://user-images.githubusercontent.com/60205335/90598017-deb6ad00-e1b7-11ea-9f84-8da870731a3a.JPG)
 
