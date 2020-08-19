@@ -1,1 +1,1 @@
-# ¡Bienvenido a BuenVecino!
+# ¡Bienvenido a ECO!
