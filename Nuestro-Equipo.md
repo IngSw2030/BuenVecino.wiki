@@ -31,6 +31,6 @@ Entre mis responsabilidades como líder de desarrollo del proyecto se encuentran
 
 ## Stiven González - Líder de Configuración
 
-![Stiven - Wiki](https://user-images.githubusercontent.com/60205335/94058466-aaca3b00-fda6-11ea-822e-d8233685fe88.jpeg)
+![Stiven - Wiki](https://user-images.githubusercontent.com/60205335/94059424-ffba8100-fda7-11ea-8082-3999b27e2fd2.jpg)
 
 Soy estudiante de octavo semestre de Ingeniería de sistemas en la Pontificia Universidad Javeriana. Tengo 20 años, con conocimientos básicos en desarrollo front end, también programo en JavaScript, Java, Python, C++ y R. Como líder de configuración daré soporte a los desarrolladores para que estos tengan su espacio de trabajo adecuado, y para que los productos de trabajo estén disponibles, además de tareas de revisión de producto, seguimiento de cambios y defectos.
